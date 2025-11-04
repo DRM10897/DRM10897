@@ -1,21 +1,19 @@
-💡 Não sou monógamo... tecnicamente.
-Não me prendo a uma única linguagem, framework ou ideia — acredito que a diversidade tecnológica é o que mantém o código vivo.
+💡 I’m not monogamous... technically. 
 
-🚀 Explorador digital apaixonado por aprender, criar e experimentar novas formas de resolver problemas.
-De HTML a JavaScript, de backend a IA, estou sempre flertando com o próximo desafio.
+I don’t commit to just one language, framework, or idea — I believe technological diversity is what keeps code alive.
 
-🧠 Interesses:
+🚀 A digital explorer passionate about learning, creating, and experimenting with new ways to solve problems. From HTML to JavaScript, from backend to AI, I’m always flirting with the next challenge.
 
-Desenvolvimento Sites
+🧠 Interests:
 
-Inteligência Artificial e Machine Learning
+Web Development
 
-Automação e otimização de processos
+Artificial Intelligence & Machine Learning
 
-Design e UX centrado em pessoas
+Process Automation & Optimization
 
-📂 Atualmente:
-Trabalhando em projetos que unem criatividade, tecnologia e propósito.
+Human-Centered Design & UX
 
-📫 Vamos conversar?
-Conecte-se comigo por aqui ou nas redes — sempre aberto a novas ideias, colaborações e códigos interessantes!
+📂 Currently: Working on projects that blend creativity, technology, and purpose.
+
+📫 Let’s talk! Connect with me here or on social media — always open to new ideas, collaborations, and interesting code!
