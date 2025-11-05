@@ -1,4 +1,4 @@
-💡 I’m not monogamous... technically. 
+💡 I’m not exist... technically. 
 
 I don’t commit to just one language, framework, or idea — I believe technological diversity is what keeps code alive.
 
